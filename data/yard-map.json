@@ -95,12 +95,14 @@
     {
       "tag": "U18",
       "vehicle": "T-01",
-      "epoch": "e2"
+      "epoch": "e2",
+      "radioMode": "twr"
     },
     {
       "tag": "U22",
       "vehicle": "T-02",
-      "epoch": "e9"
+      "epoch": "e9",
+      "radioMode": "tdoa"
     }
   ],
   "health": [
@@ -145,16 +147,6 @@
       "distanceM": 9.45,
       "quality": "direct",
       "via": "Y"
-    },
-    {
-      "tag": "U22",
-      "epoch": "e9",
-      "timeSlot": 6,
-      "round": 38,
-      "anchor": "A5",
-      "distanceM": 15.8,
-      "quality": "direct",
-      "via": "Y"
     }
   ],
   "requests": [
@@ -169,6 +161,290 @@
       "lane": "in",
       "opening": 5,
       "expiry": 11
+    }
+  ],
+  "stationClock": [
+    {
+      "map": "east-3",
+      "anchor": "A1",
+      "range": [
+        0,
+        8
+      ],
+      "offsetNs": 4.0,
+      "boundNs": 0.6
+    },
+    {
+      "map": "east-3",
+      "anchor": "A2",
+      "range": [
+        0,
+        8
+      ],
+      "offsetNs": -2.1,
+      "boundNs": 2.5
+    },
+    {
+      "map": "east-3",
+      "anchor": "A3",
+      "range": [
+        0,
+        8
+      ],
+      "offsetNs": 0.8,
+      "boundNs": 0.6
+    },
+    {
+      "map": "east-3",
+      "anchor": "A4",
+      "range": [
+        0,
+        8
+      ],
+      "offsetNs": 6.2,
+      "boundNs": 2.5
+    },
+    {
+      "map": "east-3",
+      "anchor": "A5",
+      "range": [
+        0,
+        8
+      ],
+      "offsetNs": -8.9,
+      "boundNs": 0.6
+    },
+    {
+      "map": "east-4",
+      "anchor": "A1",
+      "range": [
+        8,
+        20
+      ],
+      "offsetNs": 4.0,
+      "boundNs": 0.6
+    },
+    {
+      "map": "east-4",
+      "anchor": "A2",
+      "range": [
+        8,
+        20
+      ],
+      "offsetNs": -0.6000000000000001,
+      "boundNs": 0.6
+    },
+    {
+      "map": "east-4",
+      "anchor": "A3",
+      "range": [
+        8,
+        20
+      ],
+      "offsetNs": 0.8,
+      "boundNs": 0.6
+    },
+    {
+      "map": "east-4",
+      "anchor": "A4",
+      "range": [
+        8,
+        20
+      ],
+      "offsetNs": 7.7,
+      "boundNs": 2.5
+    },
+    {
+      "map": "east-4",
+      "anchor": "A5",
+      "range": [
+        8,
+        20
+      ],
+      "offsetNs": -8.9,
+      "boundNs": 0.6
+    }
+  ],
+  "arrivalMeasurements": [
+    {
+      "tag": "U22",
+      "epoch": "e9",
+      "anchor": "A1",
+      "round": 38,
+      "timeSlot": 6,
+      "rxTimestampNs": 60054.8729,
+      "fromGateway": "Y"
+    },
+    {
+      "tag": "U22",
+      "epoch": "e9",
+      "anchor": "A2",
+      "round": 38,
+      "timeSlot": 6,
+      "rxTimestampNs": 60052.4876,
+      "fromGateway": "Y"
+    },
+    {
+      "tag": "U22",
+      "epoch": "e9",
+      "anchor": "A4",
+      "round": 38,
+      "timeSlot": 6,
+      "rxTimestampNs": 60047.1144,
+      "fromGateway": "Y"
+    },
+    {
+      "tag": "U22",
+      "epoch": "e9",
+      "anchor": "A5",
+      "round": 38,
+      "timeSlot": 6,
+      "rxTimestampNs": 60039.4153,
+      "fromGateway": "Y"
+    },
+    {
+      "tag": "U22",
+      "epoch": "e9",
+      "anchor": "A1",
+      "round": 39,
+      "timeSlot": 7,
+      "rxTimestampNs": 70054.2516,
+      "fromGateway": "Y"
+    },
+    {
+      "tag": "U22",
+      "epoch": "e9",
+      "anchor": "A2",
+      "round": 39,
+      "timeSlot": 7,
+      "rxTimestampNs": 70051.8856,
+      "fromGateway": "Y"
+    },
+    {
+      "tag": "U22",
+      "epoch": "e9",
+      "anchor": "A4",
+      "round": 39,
+      "timeSlot": 7,
+      "rxTimestampNs": 70047.626,
+      "fromGateway": "Y"
+    },
+    {
+      "tag": "U22",
+      "epoch": "e9",
+      "anchor": "A5",
+      "round": 39,
+      "timeSlot": 7,
+      "rxTimestampNs": 70040.1141,
+      "fromGateway": "Y"
+    },
+    {
+      "tag": "U22",
+      "epoch": "e9",
+      "anchor": "A1",
+      "round": 40,
+      "timeSlot": 8,
+      "rxTimestampNs": 80053.1327,
+      "fromGateway": "Y"
+    },
+    {
+      "tag": "U22",
+      "epoch": "e9",
+      "anchor": "A2",
+      "round": 40,
+      "timeSlot": 8,
+      "rxTimestampNs": 80047.3963,
+      "fromGateway": "Y"
+    },
+    {
+      "tag": "U22",
+      "epoch": "e9",
+      "anchor": "A4",
+      "round": 40,
+      "timeSlot": 8,
+      "rxTimestampNs": 80052.3502,
+      "fromGateway": "Y"
+    },
+    {
+      "tag": "U22",
+      "epoch": "e9",
+      "anchor": "A5",
+      "round": 40,
+      "timeSlot": 8,
+      "rxTimestampNs": 80041.3788,
+      "fromGateway": "Y"
+    },
+    {
+      "tag": "U22",
+      "epoch": "e9",
+      "anchor": "A1",
+      "round": 41,
+      "timeSlot": 9,
+      "rxTimestampNs": 90051.6137,
+      "fromGateway": "Y"
+    },
+    {
+      "tag": "U22",
+      "epoch": "e9",
+      "anchor": "A2",
+      "round": 41,
+      "timeSlot": 9,
+      "rxTimestampNs": 90045.9646,
+      "fromGateway": "Y"
+    },
+    {
+      "tag": "U22",
+      "epoch": "e9",
+      "anchor": "A4",
+      "round": 41,
+      "timeSlot": 9,
+      "rxTimestampNs": 90053.5965,
+      "fromGateway": "Y"
+    },
+    {
+      "tag": "U22",
+      "epoch": "e9",
+      "anchor": "A5",
+      "round": 41,
+      "timeSlot": 9,
+      "rxTimestampNs": 90043.1096,
+      "fromGateway": "Y"
+    },
+    {
+      "tag": "U22",
+      "epoch": "e9",
+      "anchor": "A1",
+      "round": 42,
+      "timeSlot": 10,
+      "rxTimestampNs": 100050.4843,
+      "fromGateway": "Y"
+    },
+    {
+      "tag": "U22",
+      "epoch": "e9",
+      "anchor": "A2",
+      "round": 42,
+      "timeSlot": 10,
+      "rxTimestampNs": 100044.9046,
+      "fromGateway": "Y"
+    },
+    {
+      "tag": "U22",
+      "epoch": "e9",
+      "anchor": "A4",
+      "round": 42,
+      "timeSlot": 10,
+      "rxTimestampNs": 100054.5526,
+      "fromGateway": "Y"
+    },
+    {
+      "tag": "U22",
+      "epoch": "e9",
+      "anchor": "A5",
+      "round": 42,
+      "timeSlot": 10,
+      "rxTimestampNs": 100044.4079,
+      "fromGateway": "Y"
     }
   ]
 }
