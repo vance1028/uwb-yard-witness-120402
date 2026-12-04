@@ -1,0 +1,174 @@
+{
+  "slotMs": 100,
+  "maps": [
+    {
+      "id": "east-3",
+      "since": 0,
+      "anchors": {
+        "A1": [
+          0,
+          0
+        ],
+        "A2": [
+          0,
+          15
+        ],
+        "A3": [
+          22,
+          0
+        ],
+        "A4": [
+          22,
+          15
+        ],
+        "A5": [
+          28,
+          8
+        ]
+      },
+      "occluded": [
+        "A2",
+        "A4"
+      ]
+    },
+    {
+      "id": "east-4",
+      "since": 8,
+      "anchors": {
+        "A1": [
+          0,
+          0
+        ],
+        "A2": [
+          1,
+          15
+        ],
+        "A3": [
+          22,
+          0
+        ],
+        "A4": [
+          22,
+          16
+        ],
+        "A5": [
+          28,
+          8
+        ]
+      },
+      "occluded": [
+        "A4"
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "id": "out",
+      "line": [
+        [
+          9,
+          2
+        ],
+        [
+          9,
+          12
+        ]
+      ],
+      "minSlots": 3
+    },
+    {
+      "id": "in",
+      "line": [
+        [
+          13,
+          2
+        ],
+        [
+          13,
+          12
+        ]
+      ],
+      "minSlots": 3
+    }
+  ],
+  "tags": [
+    {
+      "tag": "U18",
+      "vehicle": "T-01",
+      "epoch": "e2"
+    },
+    {
+      "tag": "U22",
+      "vehicle": "T-02",
+      "epoch": "e9"
+    }
+  ],
+  "health": [
+    {
+      "anchor": "A3",
+      "state": "off",
+      "timeSlot": 6
+    },
+    {
+      "anchor": "A3",
+      "state": "on",
+      "timeSlot": 11
+    }
+  ],
+  "measurements": [
+    {
+      "tag": "U18",
+      "epoch": "e2",
+      "timeSlot": 5,
+      "round": 14,
+      "anchor": "A1",
+      "distanceM": 9.45,
+      "quality": "direct",
+      "via": "X"
+    },
+    {
+      "tag": "U18",
+      "epoch": "e2",
+      "timeSlot": 5,
+      "round": 14,
+      "anchor": "A2",
+      "distanceM": 14.84,
+      "quality": "obstructed",
+      "via": "X"
+    },
+    {
+      "tag": "U18",
+      "epoch": "e2",
+      "timeSlot": 5,
+      "round": 14,
+      "anchor": "A1",
+      "distanceM": 9.45,
+      "quality": "direct",
+      "via": "Y"
+    },
+    {
+      "tag": "U22",
+      "epoch": "e9",
+      "timeSlot": 6,
+      "round": 38,
+      "anchor": "A5",
+      "distanceM": 15.8,
+      "quality": "direct",
+      "via": "Y"
+    }
+  ],
+  "requests": [
+    {
+      "tag": "U18",
+      "lane": "out",
+      "opening": 4,
+      "expiry": 10
+    },
+    {
+      "tag": "U22",
+      "lane": "in",
+      "opening": 5,
+      "expiry": 11
+    }
+  ]
+}
